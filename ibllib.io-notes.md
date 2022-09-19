@@ -1,10 +1,10 @@
-# ibllib.io
+
 ################################### up to and including load_camera_data on https://int-brain-lab.github.io/iblenv/_autosummary/ibllib.io.raw_data_loaders.html?highlight=raw%20data%20loader#
-## ibllib.io.raw_data_loaders
+# ibllib.io.raw_data_loaders
 
-### Methods & Functions
+## Methods & Functions
 
-get_port_events
+### get_port_events
 - Returns all event timestamps from pod raw data trial that match ‘name’
 - Looks in *trial[‘behavior’][‘Events timestamps’]*
 - Parameters: trial
@@ -13,7 +13,7 @@ get_port_events
 - How will/could/is this help(ing) us?
 
 
-load_ambient_sensor
+### load_ambient_sensor
 - Loads ambient sensor data from session
 - Parameters: session_path
 - Return data: list of dicts where keys are the environmental details collected by the ambient sesnor (env'l vars stored are: temp, air pressure, and rel. humidity)
@@ -21,7 +21,7 @@ load_ambient_sensor
 - How will/could/is this help(ing) us?
 
 
-load_bpod
+### load_bpod
 - Load both settings and data from bpod (.json and .jsonable)
 - Parameters: session_path
 - Return data:
@@ -30,7 +30,7 @@ load_bpod
 - How will/could/is this help(ing) us?
 
 
-load_bpod_fronts
+### load_bpod_fronts
 - Loads BNC1 and BNC2 bpod channels times and polarities from *session_path*
 - Parameters: session_path, data (opt'l) – pre-loaded raw data dict which defaults to false
 - Return data: List of dicts BNC1 and BNC2 w/ structure of {'times':np.array, 'polarities':np.array}
@@ -38,7 +38,7 @@ load_bpod_fronts
 - How will/could/is this help(ing) us?
 
 
-load_camera_frameData
+### load_camera_frameData
 - Loads binary frame data from Bonsai camera recording workflow
 - Parameters:
 	- session_path (StrPath)
@@ -56,7 +56,7 @@ load_camera_frameData
 - How will/could/is this help(ing) us?
 
 
-load_camera_frame_count
+### load_camera_frame_count
 - Load the embedded frame count for a given session
 - Parameters: session_path, label, raw
 - Return data:
@@ -64,7 +64,7 @@ load_camera_frame_count
 - How will/could/is this help(ing) us?
 
 
-load_camera_gpio
+### load_camera_gpio
 - Load the GPIO for a given session
 - Parameters: session_path, label, as_dicts (T/F), collection
 - When as_dicts is false, then the returned raw data are in a boolean array with shape (n_frames, n_pins), otherwise GPIO is returned as a list of dictionaries with keys ('indices', 'polarities')
@@ -73,7 +73,7 @@ load_camera_gpio
 - How will/could/is this help(ing) us?
 
 
-load_camera_ssv_times
+### load_camera_ssv_times
 - Load the Bonsai frame and camera timestamps from *Camera.timestamps.ssv*
 - Parameters: session_path, camera (defaults left ?), collection (defaults w/ collection = 'raw_video_data' ?)
 - Return data:
@@ -83,7 +83,7 @@ load_camera_ssv_times
 - How will/could/is this help(ing) us?
 
 
-load_data
+### load_data
 - Load PyBpod data files (.jsonable)
 - Parameters:
 	- session path
@@ -96,7 +96,7 @@ load_data
 - How will/could/is this help(ing) us?
 
 
-load_embedded_frame_data (see documentation for more on this one's output type)
+### load_embedded_frame_data (see documentation for more on this one's output type)
 - Load the embedded frame count and GPIO for a given session
 - Parameters: session_path, label (e.g. left), raw
 	- When raw = True, raw data are returned without processing
@@ -106,7 +106,7 @@ load_embedded_frame_data (see documentation for more on this one's output type)
 - How will/could/is this help(ing) us?
 
 
-load_encoder_events
+### load_encoder_events
 - Load rotary Encoder (RE) events raw data file
 - Parameters: session_path, settings (defaults to False)
 - Events number correspond to the following bpod states:
@@ -121,7 +121,7 @@ load_encoder_events
 - How will/could/is this help(ing) us?
 
 
-load_encoder_positions
+### load_encoder_positions
 - Load Rotary Encoder (RE) positions from raw data file within a session path
 - Parameters: session_path, settings (opt'l, defaults to False)
 - Positions are RE ticks where :
@@ -136,7 +136,7 @@ load_encoder_positions
 - How will/could/is this help(ing) us?
 
 
-load_encoder_trial_info
+### load_encoder_trial_info
 - Load Rotary Encoder (RE) trial info from raw data file
 - Parameters: session_path
 - Return data: dataframe w/ 9 columns and ntrial rows
@@ -155,7 +155,7 @@ load_encoder_trial_info
 - How will/could/is this help(ing) us?
 
 
-load_mic
+### load_mic
 - Load microphone wav file to *np.array* of len nSamples
 - Parameters: session_path
 - Return data: An array of values of the sound waveform
@@ -163,7 +163,7 @@ load_mic
 - How will/could/is this help(ing) us?
 
 
-load_settings
+### load_settings
 - Load PyBpod settings files (.json)
 - Parameters: session_path
 - Return data: settings
@@ -171,7 +171,7 @@ load_settings
 - How will/could/is this help(ing) us?
 
 
-load_stim_position_screen
+### load_stim_position_screen
 - No description, look into it ?
 - Parameters:
 - Return data:
@@ -179,7 +179,7 @@ load_stim_position_screen
 - How will/could/is this help(ing) us?
 
 
-save_bool
+### save_bool
 - No description, look into it
 - Parameters:
 - Return data:
@@ -187,7 +187,7 @@ save_bool
 - How will/could/is this help(ing) us?
 
 
-sync_trials_robust
+### sync_trials_robust
 - Attempt to find matching timestamps in 2 time-series that have an offset, are drifting, and are most likely incomplete: sizes don’t have to match, some pulses may be missing in any series
 - **this part of the documentation seems incomplete**
 - Parameters:  t0, t1, diff_threshold, drift_threshold_ppm, max shift
@@ -196,7 +196,7 @@ sync_trials_robust
 - How will/could/is this help(ing) us?
 
 
-trial_times_to_times
+### trial_times_to_times
 - Parameters:
 	- raw_trial
 - Return:
