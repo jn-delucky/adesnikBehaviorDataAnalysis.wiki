@@ -1,5 +1,5 @@
 
-################################### up to and including load_camera_data on https://int-brain-lab.github.io/iblenv/_autosummary/ibllib.io.raw_data_loaders.html?highlight=raw%20data%20loader#
+https://int-brain-lab.github.io/iblenv/_autosummary/ibllib.io.raw_data_loaders.html?highlight=raw%20data%20loader#
 # ibllib.io.raw_data_loaders
 
 ## Methods & Functions
